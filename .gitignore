@@ -1,0 +1,30 @@
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Dependency directories
+node_modules/
+venv/
+__pycache__/
+
+# Build artifacts
+dist/
+build/
+
+# IDE / editor files
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# Misc
+.env
+*.bak
+
+# Virtual Environments
+backend/.venv/
+venv/
+.venv/
